@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Movies & TV Shows</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" 
+    rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="Screenshot 2026-04-24 142125.png" alt="Logo">
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn" id="all">All</button>
+            <button class="filter-btn" id="drama">Drama</button>
+            <button class="filter-btn" id="comedy">Comedy</button>
+            <button class="filter-btn" id="action">Action</button>
+            <button class="filter-btn" id="sci-fi">Sci-Fi</button>
+            <button class="filter-btn" id="thriller">Thriller</button>
+        </div>
+
+        <div class="header">
+            <h1>Browse Movies & TV Shows</h1>
+            <div class="search-box">
+                <input type="text" id="movieSearch" placeholder="Search...">
+                <button id="searchButton">Search</button>
+            </div>
+        </div>
+
+        <!-- Movie Details Section, hidden by default -->
+        <div id="movieDetails" class="movie-details" style="display: none;">
+            <h2>Movie Information</h2>
+            <img id="movieImage" src="" alt="Movie Image">
+            <p id="movieTitle">Title:</p>
+            <p id="movieOverview">Overview:</p>
+            <p id="movieReleaseDate">Release Date:</p>
+            <p id="movieGenre">Genres:</p>
+            <p id="movieRating">Rating:</p>
+        </div>
+
+        <!-- Movie Grid Section -->
+        <div id="movieGrid" class="movie-grid"></div>
+
+        <!-- Buttons to Load More and Clear Data -->
+        <div class="action-buttons">
+            <button id="loadMoreBtn">Load More</button>
+            <button id="clearBtn">Clear All</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
